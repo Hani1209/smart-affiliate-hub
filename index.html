@@ -61,7 +61,7 @@
     <section class="subscribe">
       <h2>احصل على دليل المقارنة التالي</h2>
       <p>أرسل بريدك لتلقي تنبيه عند نشر مراجعات جديدة.</p>
-      <form id="subscribe-form"><input id="email" type="email" required aria-label="البريد الإلكتروني" placeholder="بريدك الإلكتروني"><button type="submit">إشترك</button></form>
+      <form id="subscribe-form"><input id="email" type="email" required aria-label="البريد الإلكتروني" placeholder="بريدك الإلكتروني"><button type="submit">اشترك</button></form>
       <p id="form-message" aria-live="polite"></p>
     </section>
   </main>
@@ -70,7 +70,7 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     document.getElementById('subscribe-form').addEventListener('submit', function (event) {
-      event.preventenceDefault();
+      event.preventDefault();
       document.getElementById('form-message').textContent = 'تم حفظ طلبك في هذه المعاينة. يلزم ربط خدمة بريد إلكتروني قبل إطلاق الموقع.';
     });
   </script>
